@@ -22,8 +22,9 @@ Explore Nusa adalah sebuah proyek landing page yang bertujuan mempromosikan dest
 
 ```bash
 # Clone repositori
-git clone https://github.com/feriistwnn/explorenusa.git
+git clone https://github.com/FeriiStwnn/ExploreNusa.git
 
 # Masuk ke direktori project
 cd explore-nusa
+buka index.html 
 
